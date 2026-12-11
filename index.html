@@ -110,6 +110,16 @@
       margin-bottom: 6px;
     }
 
+    .section ul {
+      margin: 0 0 20px 22px;
+    }
+
+    .section li {
+      font-size: 1rem;
+      text-align: justify;
+      margin-bottom: 10px;
+    }
+
     .entry {
       display: flex;
       align-items: flex-start;
@@ -192,6 +202,48 @@
       display: none;
     }
 
+    .exp-entry {
+      margin-bottom: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(32, 33, 36, 0.15);
+    }
+
+    .exp-entry:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .exp-desc {
+      text-align: justify;
+      margin-top: 10px;
+      margin-bottom: 0;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+
+    .exp-org {
+      font-size: 1.30rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .exp-loc {
+      color: #5f6368;
+      margin-bottom: 0;
+    }
+
+    .exp-role {
+      color: #5f6368;
+      margin-bottom: 0;
+      text-align: right;
+    }
+
     .footer {
       margin-top: 40px;
       border-top: 1px solid rgba(32, 33, 36, 0.15);
@@ -226,6 +278,11 @@
       .entry {
         flex-direction: column;
         gap: 16px;
+      }
+
+      .exp-header {
+        flex-direction: column;
+        gap: 2px;
       }
 
       .entry-media {
@@ -263,6 +320,7 @@
 
     <div class="tabs">
       <button class="tab active" data-target="panel-publication" type="button">Publication</button>
+      <button class="tab" data-target="panel-experience" type="button">Experience</button>
       <button class="tab" data-target="panel-hackathons" type="button">Hackathons</button>
     </div>
 
@@ -337,6 +395,59 @@
         </div>
       </div>
     </div>
+
+    <div id="panel-experience" class="panel hidden">
+      <div class="exp-entry">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-org">Mednoia</h3>
+            <p class="exp-loc">Seattle, WA</p>
+          </div>
+          <p class="exp-role">Founding Engineer<br><em>(Jun 2026 — Sep 2026)</em></p>
+        </div>
+        <p class="exp-desc">Led the end-to-end R&D of a two-branch acoustic screening system for lung cancer on the
+          Coswara dataset and other datasets, taking sustained vowels and number-counting audio
+          through quality control, OpenSMILE eGeMAPSv02 feature extraction, and MLP classifiers to
+          held-out AUROCs of 0.70 (vowels) and 0.73 (counting) on a 1,548-subject fair cohort and a
+          quality-aware HeAR + Wav2Vec2 fusion benchmark reaching AUROC 0.81–0.84.</p>
+      </div>
+
+      <div class="exp-entry">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-org">Zentinel</h3>
+            <p class="exp-loc">India</p>
+          </div>
+          <p class="exp-role">AI Engineer (Freelance)<br><em>(Oct 2026 — Present)</em></p>
+        </div>
+        <p class="exp-desc">Building OCR for medical documents and an LLM-assisted adherence system.</p>
+      </div>
+
+      <div class="exp-entry">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-org">Timmins Consulting</h3>
+            <p class="exp-loc">Malaysia</p>
+          </div>
+          <p class="exp-role">AI Engineer (Freelance)<br><em>(May 2026 — Jun 2026)</em></p>
+        </div>
+        <p class="exp-desc">Built a customer charbot with RAG over course content with grounded, source-cited answers.</p>
+      </div>
+
+      <div class="exp-entry">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-org">ISSG &amp; SpineDAO</h3>
+            <p class="exp-loc">France</p>
+          </div>
+          <p class="exp-role">AI Engineer (Freelance)<br><em>(Sep 2025 — Dec 2025)</em></p>
+        </div>
+        <p class="exp-desc">Contributed to building Spinal Social Network. Built a production
+          hypothesis engine for traditional and modern spinal medicine, SpineQuest verification
+          flows, and a search platform for internal ISSG researchers.</p>
+      </div>
+    </div>
+
     <div class="section">
       <h2>Contact</h2>
       <p>Feel free to reach out for collaborations via
